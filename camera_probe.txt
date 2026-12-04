@@ -1,0 +1,27 @@
+=== Workspace (0xE62C0D0) pointer slots 0x00..0x600 ===
+  WS+0x8 -> 0xE62C0D0 class="Workspace"
+  WS+0x10 -> 0x106BFCE0 class="H#"
+  WS+0x60 -> 0xE94DAC0 class="DataModel"
+  [CAMERA_SLOT] WS+0x4A8 -> 0x1CDD1CF0
+
+=== Workspace children (8) ===
+  [CAMERA_CHILD[0]] -> 0x1CDD1CF0
+
+=== Matrix candidates on Workspace (0x00..0x800) ===
+
+=== Matrix candidates on DataModel (0x00..0x600) ===
+
+=== Matrix candidates on Camera (0x1CDD1CF0, 0x00..0x600) ===
+  [CAM+0xB0] ndc=(0.161577, 0.39381) w=-739.524 | m0=0 m5=0 m10=0 m15=-739.524
+  [CAM+0xD0] ndc=(0.0481386, 0.39381) w=-2217.11 | m0=1 m5=-291.232 m10=0 m15=0
+  [CAM+0xD8] ndc=(-0.22709, 0.553218) w=-4007.67 | m0=0 m5=-739.524 m10=1 m15=-291.232
+  [CAM+0xDC] ndc=(-0.530738, -0.025549) w=4177.42 | m0=0 m5=1 m10=0 m15=303.567
+  [CAM+0x18C] ndc=(0.0481386, 0.39381) w=-2217.11 | m0=1 m5=-291.232 m10=0 m15=0
+  [CAM+0x194] ndc=(-0.22709, 0.553218) w=-4007.67 | m0=0 m5=-739.524 m10=1 m15=-291.232
+  [CAM+0x198] ndc=(-0.530738, -0.025549) w=4177.42 | m0=0 m5=1 m10=0 m15=303.567
+  [CAM+0x1BC] ndc=(0.048098, 0.393477) w=-2218.99 | m0=1 m5=-291.232 m10=0 m15=0
+  [CAM+0x1C4] ndc=(-0.244886, 0.597074) w=-3716.44 | m0=0 m5=-740.149 m10=1 m15=0
+  [CAM+0x1C8] ndc=(-0.572813, -0.0275511) w=3873.85 | m0=0 m5=1 m10=0 m15=0
+  [CAM+0x1CC] ndc=(0.0112999, 0.393477) w=-9445.12 | m0=1 m5=0 m10=0 m15=0
+  [CAM+0x228] ndc=(0, -0.351583) w=303.567 | m0=0 m5=1 m10=0 m15=303.567
+  [CAM+0x22C] ndc=(0.144321, 0.39381) w=-739.524 | m0=1 m5=0 m10=0 m15=-739.524

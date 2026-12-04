@@ -1,0 +1,4 @@
+=== Players (0xE94F0D0) children/vector scan ===
+  Vector at Players+0x70 -> vecPtr=0x1D223028 count=2 playerClassMatches=1
+    [0] 0x1D1218D0 (Player)
+    [1] 0x1D20BFC0

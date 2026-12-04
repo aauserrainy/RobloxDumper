@@ -1,0 +1,11 @@
+{
+  "kFakeDataModel": "0x69BB388",
+  "kFakeDataModelToDataModel": "0x40",
+  "kDataModelWorkspace": "0x168",
+  "kInstanceParent": "0x60",
+  "kInstanceName": "0x68",
+  "kInstanceClassDesc": "0x18",
+  "kClassDescName": "0x8",
+  "kInstanceChildrenStart": "0x70",
+  "kLocalPlayer": "0x118"
+}
